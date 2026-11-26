@@ -48,14 +48,14 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 |Supply Staff|Stores|Book (list of books) |
+| 2 |Subject Teacher|checks for count (of)|Book (List of books)|
+| 3 |Subject Teacher|Request| Book|
+| 4 |Student|Borrows|Book|
+| 5 |Student|Fills out|Borrow record|
+| 6 |Supply office|Records|Borrow record|
+| 7 |Student|Claims|Book|
+| 8 |Student|Returns|Book|
 
 ---
 
