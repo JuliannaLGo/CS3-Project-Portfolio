@@ -67,11 +67,11 @@ Not every object needs to become a class. Choose only the objects that are impor
 
 | No. | Class | What does it represent? |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 |Book |book item, its stock count, and its availability status|
+| 2 |Student |student who requests, claims, borrows, and returns books |
+| 3 |SubjectTeacher |teacher who checks book counts and requests books |
+| 4 |SupplyStaff |supply staff who manage book stock and log borrow records |
+| 5 |BorrowRecord |record of borrowed, claimed, and returned books |
 
 ---
 
