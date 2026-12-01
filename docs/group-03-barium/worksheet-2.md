@@ -81,28 +81,32 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** Book
 
 **Purpose:**  
-__________________________________________________
-
+A Book class acts as the blueprint for creating and managing individual book objects in your system, defining the attributes each book holds (such as its ID, title, stock count, and availability status) and the actions it can perform (such as updating its stock when borrowed or returned).
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+| Book ID | Assigned set of letters and numbers that identify the book.|
+| Title | The title or name of the book. |
+| Stock Count | The amount of books that are in stock. |
+| Availability Status | The status that states whether the book can currently be borrowed or not.|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+| get_book_id()| Lets the system check the book's ID code.|
+| get_title()| Lets the system read the book's name.|
+| get_stock_cnt()| Lets the system check how many copies are left.|
+| get_avail_stat()| Lets the system check if the book is allowed to be borrowed right now.|
+| set_title()| Lets the system update or change the book's name (for example, if staff need to fix a typo).|
+| set_stock_cnt()| Lets the system update the inventory number, while checking to make sure the count never drops below zero.|
+| set_avail_stat()| Lets staff manually change whether the book can be borrowed (like setting it to "Reserved" or "Unavailable").|
+| is_id_valid()| Ensures that the ID follows the correct formal and is unique and appropriate.|
+| show_info()| Shows the complete info, including all attributes.|
 
 ---
 
