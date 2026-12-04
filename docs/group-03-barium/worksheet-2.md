@@ -226,6 +226,7 @@ Serves as parent class for SupplyStaff, SubjectTeacher, and Student.
 | set_name() | checks and validates inputted name |
 | get_ID() | retrieves ID |
 | set_ID() | validates ID given |
+| show_info() | returns data |
 
 ---
 
