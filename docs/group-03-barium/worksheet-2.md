@@ -69,7 +69,7 @@ Not every object needs to become a class. Choose only the objects that are impor
 |:---:|---|---|
 | 1 |Book |book item, its stock count, and its availability status|
 | 2 |Student |student who requests, claims, borrows, and returns books |
-| 3 |SubjectTeacher |teacher who checks book counts and requests books |
+| 3 |SubjectTeacher |teacher who requests books of a subject at a certain amount |
 | 4 |SupplyStaff |supply staff who manage book stock and log borrow records |
 | 5 |BorrowRecord |record of borrowed, claimed, and returned books |
 
@@ -91,6 +91,7 @@ A Book class acts as the blueprint for creating and managing individual book obj
 |---|---|
 | Book ID | Assigned set of letters and numbers that identify the book.|
 | Title | The title or name of the book. |
+| Subject | The book's main topic, or subject |
 | Stock Count | The amount of books that are in stock. |
 | Availability Status | The status that states whether the book can currently be borrowed or not.|
 
@@ -112,30 +113,93 @@ A Book class acts as the blueprint for creating and managing individual book obj
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** Student
 
 **Purpose:**  
-__________________________________________________
+
+The students is the main receiver of borrowed books, and is the one who is expected to keep the books in condition and return borrowed books at the scheduled time.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+| Name | Name of Student |
+| ID | Student's Designated ID |
+| Book_Borrowed | A list of all books being borrowed by the student |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+| get_name() | retrieves student name |
+| set_name() | checks and validates inputted student name |
+| get_ID() | retrieves student ID |
+| set_ID() | validates student ID given |
+| add_book() | adds a book to the student's own list of borrowed books |
+| show_info() | shows student's organized attributes |
 
 ---
+
+### Class No. 3
+
+**Class Name:** SubjectTeacher
+
+**Purpose:**  
+
+Serves as the main requester for books of a certain topic and at a certain amount for the students. 
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| Name | Name of Subject Teacher |
+| ID | Subject Teacher's Designated ID |
+| Subject | Subject Teacher's Assigned Subject |
+
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| get_name() | retrieves teacher name |
+| set_name() | checks and validates inputted teacher name |
+| get_ID() | retrieves subject teacher ID |
+| set_ID() | validates subject teacher ID given |
+| get_subject() | retrieves teacher's assigned subject |
+| set_subjects() | obtains, validates, and sets teacher's subject |
+| request() | obtains list of available books in supply, then forwards a specific subject and amount of books to the supply staff |
+| show_info() | returns organized list of info/attributes |
+
+---
+
+### Class No. 4
+
+**Class Name:** SupplyStaff
+
+**Purpose:**  
+
+Serves as the manager of the school's book supply. Book requests and returns first go to the staff themself
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| Name | Name of Staff |
+| ID | Staff's Designated ID |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| get_name() | retrieves name |
+| set_name() | checks and validates inputted name |
+| get_ID() | retrieves ID |
+| set_ID() | validates ID given |
+| send_books() | input a name, subject, title, and amount. If found, that book's supply is reduced, and books are sent to the teacher or students for distribution. |
+| return_books() | return books to the supply in bulk or in small amounts |
+| update_books() | If book amount is altered in real life not from return or sending, then the supply is updated directly |
+| show_info() | displays attributes in an organized manner |
+
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
