@@ -71,7 +71,8 @@ Not every object needs to become a class. Choose only the objects that are impor
 | 2 |Student |student who requests, claims, borrows, and returns books |
 | 3 |SubjectTeacher |teacher who requests books of a subject at a certain amount |
 | 4 |SupplyStaff |supply staff who manage book stock and log borrow records |
-| 5 |BorrowRecord |record of borrowed, claimed, and returned books |
+| 5 |User |parent class of all users |
+| 6 |BorrowRecord |record of borrowed, claimed, and returned books |
 
 ---
 
