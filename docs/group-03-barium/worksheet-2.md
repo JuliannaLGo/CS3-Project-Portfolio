@@ -72,7 +72,7 @@ Not every object needs to become a class. Choose only the objects that are impor
 | 3 |SubjectTeacher |teacher who requests books of a subject at a certain amount |
 | 4 |SupplyStaff |supply staff who manage book stock and log borrow records |
 | 5 |User |parent class of all users |
-| 6 |BorrowRecord |record of borrowed, claimed, and returned books |
+| 6 |Record |record of borrowed, claimed, and returned books |
 
 ---
 
@@ -277,6 +277,7 @@ Determine how your identified classes are related to one another.
 | 4 | User | Inheritance | SubjectTeacher | SubjectTeacher inherits methods and attributes from User |
 | 5 | User | Inheritance | Student | Student inherits methods and attributes from User |
 | 6 | Student | Aggregation | Book | Student has a book_borrowed list of Books |
+| 7 | Record | Association | Book | Record keeps tracks of Books |
 
 ### Relationship Types
 
