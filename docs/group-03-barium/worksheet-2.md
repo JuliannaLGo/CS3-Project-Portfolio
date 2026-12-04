@@ -227,6 +227,36 @@ Serves as parent class for SupplyStaff, SubjectTeacher, and Student.
 | get_ID() | retrieves ID |
 | set_ID() | validates ID given |
 
+---
+
+### Class No. 6
+
+**Class Name:** Record
+
+**Purpose:**  
+
+Serves as a class that keeps track of borrowing records.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| Name | Name |
+| ID | Designated ID |
+| Date Borrowed | Date Borrowed |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| get_name() | retrieves name |
+| set_name() | checks and validates inputted name |
+| get_ID() | retrieves ID |
+| set_ID() | validates ID given |
+| get_date_brw() | retrieves date borrowed |
+| set_date_brw() | checks and validates inputted date |
+
+
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
