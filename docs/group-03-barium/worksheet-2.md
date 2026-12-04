@@ -15,16 +15,16 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | Student | The person who borrows books from the Supply Office. |
+| 2 | Supply Office Staff | The person responsible for managing and recording borrowed |
+| 3 | Book | The physical learning material assigned to a student.|
+| 4 | Student ID | The unique identification number of each student. |
+| 5 | Book ID | The unique identification number assigned to each book. |
+| 6 | Borrowing Record | Contains the details of a student's borrowed book. |
+| 7 | Date Borrowed | Records the date when the student claimed the book. |
+| 8 | School Year | Identifies the academic year when the book was borrowed. |
+| 9 | Return Record | Contains information about the return of a borrowed book. |
+| 10 | Book Status | Indicates whether a book is borrowed, returned, lost, or damaged. |
 
 ### Object Evaluation
 
