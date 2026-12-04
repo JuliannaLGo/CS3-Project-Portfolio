@@ -200,6 +200,32 @@ Serves as the manager of the school's book supply. Book requests and returns fir
 | update_books() | If book amount is altered in real life not from return or sending, then the supply is updated directly |
 | show_info() | displays attributes in an organized manner |
 
+---
+
+### Class No. 5
+
+**Class Name:** User
+
+**Purpose:**  
+
+Serves as parent class for SupplyStaff, SubjectTeacher, and Student.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| Name | Name |
+| ID | Designated ID |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| get_name() | retrieves name |
+| set_name() | checks and validates inputted name |
+| get_ID() | retrieves ID |
+| set_ID() | validates ID given |
+
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
@@ -213,12 +239,12 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 1 | SupplyStaff | Association | Student | SupplyStaff processes book returns from students |
+| 2 | SupplyStaff | Association | SubjectTeacher | SupplyStaff processes requests from SubjectTeachers |
+| 3 | User | Inheritance | SupplyStaff | SupplyStaff inherits methods and attributes from User |
+| 4 | User | Inheritance | SubjectTeacher | SubjectTeacher inherits methods and attributes from User |
+| 5 | User | Inheritance | Student | Student inherits methods and attributes from User |
+| 6 | Student | Aggregation | Book | Student has a book_borrowed list of Books |
 
 ### Relationship Types
 
