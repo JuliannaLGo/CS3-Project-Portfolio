@@ -38,3 +38,5 @@ Your diagram should include:
 #### C. Overall Design Explanation
 
 Explain briefly how your classes work together in your proposed system.
+
+The system uses six classes to manage book borrowing, returning and its inventory. Users can be Students,Teachers or The Supply staff. Teachers request books, staff manage the inventory, and students borrow books. Records keep track of borrowing transactions, while the Book class stores book information and availability.
