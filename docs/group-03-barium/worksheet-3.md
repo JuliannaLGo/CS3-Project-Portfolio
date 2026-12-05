@@ -24,9 +24,12 @@ Note: Please check docs for the diagram
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| User | General term for any personnel/student | Simplify the processes and variable management of the system |
+| Student | Primary receiver of books | To represent the students that should receive books |
+| SubjectTeacher | Requester of books from supply | Represents the teacher users of the system who need books to send to students |
+| Book | Books in supply or in circulation | Is the main object being manipulated, added or subtracted from total supply |
+| SupplyStaff | Main handler of supply of books | Acts as the manager of the supply; needed to keep proper track of supply |
+| BookSupply | Source of all books | Supply to be modified and updates when transfers are made |
 
 #### B. Explain Your Relationships
 
