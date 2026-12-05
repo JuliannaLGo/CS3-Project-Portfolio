@@ -30,6 +30,7 @@ Note: Please check docs for the diagram
 | Book | Books in supply or in circulation | Is the main object being manipulated, added or subtracted from total supply |
 | SupplyStaff | Main handler of supply of books | Acts as the manager of the supply; needed to keep proper track of supply |
 | BookSupply | Source of all books | Supply to be modified and updates when transfers are made |
+| Record | Borrowing record | To keep track of who borrowed books.  |
 
 #### B. Explain Your Relationships
 
