@@ -32,9 +32,9 @@ Note: Please check docs for the diagram
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| User ← SubjectTeacher, SupplyStaff, Student | All three roles inherit name, id, and their getters/setters from User. |
+| SubjectTeacher — SupplyStaff | Subject teachers submit book requests to supply staff for processing. |
+| SupplyStaff — Student | Supply staff issue borrowed books to students and process their returns. |
 
 #### C. Overall Design Explanation
 
